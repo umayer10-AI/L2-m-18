@@ -1,0 +1,21 @@
+# Dependencies & Build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+
+# Logs & Testing
+*.log
+coverage/
+
+# Temporary Files
+commit-message.txt
