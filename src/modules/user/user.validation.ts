@@ -1,4 +1,4 @@
-import { z } from "zod"
+import { z } from "zod";
 
 export const createUserSchema = z.object({
 	name: z
@@ -13,13 +13,13 @@ export const createUserSchema = z.object({
 		.email({ error: "email is not valid" })
 		.max(255, { error: "email is not valid" })
 		.toLowerCase(),
-})
+});
 
 export const updateUserSchema = createUserSchema
 	.exactPartial()
 	.refine((data) => Object.keys(data).length > 0, {
 		error: "Send at least one field to update",
-	})
+	});
 
-export type CreateUserInputType = z.infer<typeof createUserSchema>
-export type UpdateUserInputType = z.infer<typeof updateUserSchema>
+export type CreateUserInputType = z.infer<typeof createUserSchema>;
+export type UpdateUserInputType = z.infer<typeof updateUserSchema>;
