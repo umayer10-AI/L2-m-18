@@ -4,6 +4,7 @@ import {
 	updateUserSchema,
 } from "../modules/user/user.validation"
 
+
 const nameSchema = z.string().trim().min(1)
 console.log(nameSchema.parse("  Mira  "))
 const result = nameSchema.safeParse(123)
