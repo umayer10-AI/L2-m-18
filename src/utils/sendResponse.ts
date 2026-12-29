@@ -5,7 +5,6 @@ type TResponse<T> = {
 	success: boolean;
 	message: string;
 	data?: T;
-	// biome-ignore lint: Can be any type, as it can be an object or a string
 	error?: any;
 };
 
