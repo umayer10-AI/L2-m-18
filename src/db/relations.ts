@@ -1,9 +1,9 @@
-import { defineRelations } from "drizzle-orm"
-import { profilesTable } from "@/db/schema/profiles"
-import { tagsTable } from "@/db/schema/tags"
-import { todosTable } from "@/db/schema/todos"
-import { todoTagsTable } from "@/db/schema/todoTags"
-import { usersTable } from "@/db/schema/users"
+import { defineRelations } from "drizzle-orm";
+import { profilesTable } from "./schema/profiles";
+import { tagsTable } from "./schema/tags";
+import { todosTable } from "./schema/todos";
+import { todoTagsTable } from "./schema/todoTags";
+import { usersTable } from "./schema/users";
 
 export const relations = defineRelations(
 	{
@@ -40,4 +40,4 @@ export const relations = defineRelations(
 			todos: r.many.todos(),
 		},
 	}),
-)
+);
